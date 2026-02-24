@@ -1,0 +1,17 @@
+📦 ai-system-docs/
+ ┣ 📂 docs/
+ ┃ ┣ 📄 01_Product_Requirements.md
+ ┃ ┣ 📄 02_System_Architecture.md
+ ┃ ┣ 📄 03_Detailed_Design_Document.md
+ ┃ ┣ 📄 04_Model_Integration.md
+ ┃ ┣ 📄 05_Prompt_Engineering_Guide.md
+ ┃ ┣ 📄 06_Evaluation_Strategy.md
+ ┃ ┣ 📄 07_Performance_Testing.md
+ ┃ ┣ 📄 08_Security_and_Privacy.md
+ ┃ ┣ 📄 09_Deployment_Guide.md
+ ┃ ┣ 📄 10_Roadmap_and_Scalability.md
+ ┣ 📂 diagrams/
+ ┣ 📂 examples/
+ ┣ README.md
+ ┣ CONTRIBUTING.md
+ ┣ LICENSE
